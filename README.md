@@ -90,7 +90,7 @@ El sistema utiliza reglas para relacionar las variables de entrada con la decisi
 
 Las reglas permiten modelar el comportamiento esperado del sistema frente a diferentes condiciones.
 
-##Flujo del sistema
+## Flujo del sistema
 
 El proceso de decisión sigue varias etapas:
 
